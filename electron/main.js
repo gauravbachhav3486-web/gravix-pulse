@@ -100,9 +100,9 @@ function createOverlayWindow() {
     minWidth: 520,
     minHeight: 60,
     frame: false,
-    transparent: true,
+    transparent: false,
     alwaysOnTop: true,
-    backgroundColor: '#00000000',
+    backgroundColor: '#0c1018',
     hasShadow: false,
     webPreferences: {
       preload: path.resolve(__dirname, 'preload.cjs'),
@@ -112,8 +112,10 @@ function createOverlayWindow() {
     },
   });
 
-  // Keep the overlay completely invisible during screen sharing on Meet, Zoom, and Teams
-  mainWindow.setContentProtection(true);
+  // Keep the overlay completely invisible during screen sharing on Meet, Zoom, and Teams// mainWindow.setContentProtection(true);
+  mainWindow.setOpacity(1);
+
+  //mainWindow.setContentProtection(true);
   mainWindow.setAlwaysOnTop(true, 'screen-saver');
   mainWindow.setVisibleOnAllWorkspaces(true, { visibleOnFullScreen: true });
 
