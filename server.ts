@@ -12,7 +12,8 @@ import {
   buildFitAnalysisPrompts,
   buildInterviewSystemInstruction,
   type PromptProfileInput,
-} from './src/utils/promptBuilder';
+} from './src/utils/promptBuilder.ts';
+
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
