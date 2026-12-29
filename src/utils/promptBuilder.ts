@@ -7,7 +7,7 @@ export {
   stripRoboticFiller,
   type PromptProfileInput,
   type QuestionIntentBucket,
-} from '../../server/services/promptCompiler';
+} from '../../server/services/promptCompiler.ts';
 
 export function buildFitAnalysisPrompts(params: {
   resumeSummary: string;

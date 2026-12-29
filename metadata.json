@@ -1,0 +1,6 @@
+{
+  "name": "Gravix-Pulse",
+  "description": "Real-time AI meeting, coding, and mock-interview practice copilot with webcam teleprompter, live audio, screen analysis, and companion sync.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

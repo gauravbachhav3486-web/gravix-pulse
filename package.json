@@ -1,14 +1,14 @@
-{
+﻿{
   "name": "gravix-pulse",
   "private": true,
   "version": "1.0.0",
-  "description": "Gravix-Pulse — Real-Time AI Meeting, Coding & Mock-Interview Practice Copilot",
+  "description": "Gravix-Pulse â€” Real-Time AI Meeting, Coding & Mock-Interview Practice Copilot",
   "author": "Gravix-Pulse",
   "type": "module",
   "main": "electron/main.js",
   "scripts": {
     "dev": "tsx server.ts",
-    "start": "node server.ts",
+    "start": "npx tsx server.ts",
     "build": "vite build",
     "build:server": "esbuild server.ts --bundle --platform=node --format=esm --packages=external --outfile=electron/server.mjs",
     "build:electron": "npm run build && npm run build:server",
@@ -80,3 +80,4 @@
     ]
   }
 }
+
