@@ -1,0 +1,79 @@
+[
+  {
+    "id": "python-fullstack",
+    "value": "python-fullstack",
+    "label": "Python Full-Stack Developer",
+    "focusSummary": "Python · Django/FastAPI · REST · React/JS · SQL · System Architecture",
+    "defaultRole": "Python Full-Stack Developer",
+    "defaultLanguage": "Python",
+    "defaultStyle": "deep-technical",
+    "sampleResume": "Built scalable REST & async APIs with Python, FastAPI, Django, PostgreSQL, and Redis paired with modern React/JavaScript frontends, Dockerized CI/CD, and clean modular architecture.",
+    "contributor": "core"
+  },
+  {
+    "id": "sde-dsa",
+    "value": "sde-dsa",
+    "label": "Software Engineer (SDE / DSA)",
+    "focusSummary": "Algorithms · Big-O Complexity · Modular Code · Edge Cases · System Design",
+    "defaultRole": "Software Engineer (SDE)",
+    "defaultLanguage": "JavaScript / TypeScript",
+    "defaultStyle": "deep-technical",
+    "sampleResume": "Strong foundation in data structures, graphs, dynamic programming, sliding window, and distributed system design. Experienced in writing clean modular code with optimal time and space complexity.",
+    "contributor": "core"
+  },
+  {
+    "id": "data-analyst",
+    "value": "data-analyst",
+    "label": "Data Analyst (Excel, SQL, BI)",
+    "focusSummary": "XLOOKUP / INDEX-MATCH · SQL Window Functions · Power BI DAX · Business KPIs",
+    "defaultRole": "Senior Data Analyst",
+    "defaultLanguage": "SQL",
+    "defaultStyle": "concise-bullets",
+    "sampleResume": "Analyzed multi-million-row datasets using SQL window functions, CTEs, complex joins, Excel dynamic arrays/XLOOKUP/Pivot tables, and Power BI DAX & Tableau dashboards to drive executive KPI decisions.",
+    "contributor": "core"
+  },
+  {
+    "id": "data-scientist",
+    "value": "data-scientist",
+    "label": "Data Scientist / ML Engineer",
+    "focusSummary": "Pandas · NumPy · EDA · Feature Engineering · Scikit-Learn · Evaluation Metrics",
+    "defaultRole": "Data Scientist / ML Engineer",
+    "defaultLanguage": "Python",
+    "defaultStyle": "deep-technical",
+    "sampleResume": "Built end-to-end ML pipelines using Python, Pandas, NumPy, Scikit-Learn, and XGBoost. Experienced in hypothesis testing, A/B experimentation, feature engineering, class imbalance handling, and ROC-AUC/RMSE optimization.",
+    "contributor": "core"
+  },
+  {
+    "id": "devops-sre",
+    "value": "custom",
+    "label": "DevOps / SRE Engineer",
+    "focusSummary": "Docker · Kubernetes · Terraform · CI/CD · Observability · Incident Response",
+    "defaultRole": "DevOps / SRE Engineer",
+    "defaultLanguage": "Python",
+    "defaultStyle": "deep-technical",
+    "sampleResume": "Automated container deployments with Docker, Kubernetes, and GitHub Actions CI/CD, provisioned cloud infrastructure with Terraform, and maintained SLIs/SLOs with Prometheus and Grafana.",
+    "contributor": "community"
+  },
+  {
+    "id": "frontend-react",
+    "value": "custom",
+    "label": "Frontend Engineer (React / TS)",
+    "focusSummary": "React 19 · TypeScript · Core Web Vitals · State Machines · Accessibility",
+    "defaultRole": "Frontend Engineer (React / TypeScript)",
+    "defaultLanguage": "JavaScript / TypeScript",
+    "defaultStyle": "concise-bullets",
+    "sampleResume": "Built accessible, responsive React and TypeScript applications with optimized rendering, strong Core Web Vitals, clean modular hooks, and automated E2E/unit testing.",
+    "contributor": "community"
+  },
+  {
+    "id": "custom",
+    "value": "custom",
+    "label": "General / Custom Role",
+    "focusSummary": "Adapts dynamically to your pasted job description and resume highlights",
+    "defaultRole": "Custom Tech / Product Role",
+    "defaultLanguage": "Python",
+    "defaultStyle": "concise-bullets",
+    "sampleResume": "Paste the target job description, key responsibilities, and your background highlights here so Gravix-Pulse adapts dynamically to your exact role.",
+    "contributor": "core"
+  }
+]
