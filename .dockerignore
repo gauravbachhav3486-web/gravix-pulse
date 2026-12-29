@@ -1,0 +1,10 @@
+node_modules
+dist
+release
+.git
+.env
+.env.local
+*.log
+coverage
+electron/server.mjs
+.aistudio

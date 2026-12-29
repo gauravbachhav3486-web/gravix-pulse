@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Gravix-Pulse — AI Copilot Side Panel</title>
+    <link rel="stylesheet" href="sidepanel.css" />
+  </head>
+  <body>
+    <main class="shell" aria-label="Gravix-Pulse Copilot">
+      <iframe
+        id="copilot-frame"
+        class="copilot-frame"
+        src="https://gravix-pulse.onrender.com"
+        title="Gravix-Pulse AI Copilot"
+        allow="microphone; clipboard-read; clipboard-write; autoplay"
+        referrerpolicy="strict-origin-when-cross-origin"
+      ></iframe>
+
+      <!-- Loading state -->
+      <div id="loading-overlay" class="overlay" role="status" aria-live="polite">
+        <div class="status-card">
+          <div class="pulse-ring" aria-hidden="true">
+            <span class="pulse-dot"></span>
+          </div>
+          <h1 class="status-title">Gravix-Pulse</h1>
+          <p class="status-text">Connecting to your live copilot…</p>
+        </div>
+      </div>
+
+      <!-- Offline / unreachable fallback -->
+      <div id="offline-overlay" class="overlay hidden" role="alert">
+        <div class="status-card">
+          <div class="badge-offline" aria-hidden="true">Offline</div>
+          <h1 class="status-title">Unable to reach Gravix-Pulse</h1>
+          <p id="offline-reason" class="status-text">
+            Check your internet connection and retry, or open the app directly in a new tab.
+          </p>
+          <div class="actions">
+            <button id="retry-btn" type="button" class="btn btn-primary">Retry</button>
+            <a
+              href="https://gravix-pulse.onrender.com"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-secondary"
+            >
+              Open in New Tab
+            </a>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <script src="sidepanel.js"></script>
+  </body>
+</html>

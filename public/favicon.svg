@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="bgGrad" x1="6" y1="4" x2="58" y2="60" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#111827" />
+      <stop offset="100%" stop-color="#0c1018" />
+    </linearGradient>
+    <linearGradient id="pulseBoltGrad" x1="12" y1="14" x2="52" y2="50" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#00f5d4" />
+      <stop offset="50%" stop-color="#10b981" />
+      <stop offset="100%" stop-color="#3b82f6" />
+    </linearGradient>
+    <radialGradient id="ambientGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#00f5d4" stop-opacity="0.28" />
+      <stop offset="65%" stop-color="#3b82f6" stop-opacity="0.08" />
+      <stop offset="100%" stop-color="#0c1018" stop-opacity="0" />
+    </radialGradient>
+    <filter id="neonGlow" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="2.2" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Dark rounded-square badge -->
+  <rect x="2" y="2" width="60" height="60" rx="15" fill="url(#bgGrad)" stroke="#1e293b" stroke-width="2" />
+  <circle cx="32" cy="32" r="24" fill="url(#ambientGlow)" />
+
+  <!-- Subtle pulse baseline -->
+  <path
+    d="M9 34H17.5L22 25L27.5 39L34 15L39.5 47L44.5 29L48 34H55"
+    stroke="url(#pulseBoltGrad)"
+    stroke-width="3.6"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+    filter="url(#neonGlow)"
+  />
+
+  <!-- Crisp lightning bolt accent peak -->
+  <path
+    d="M35.5 13.5L27.5 31.5H34L30.5 50.5L41.5 28.5H34.5L35.5 13.5Z"
+    fill="url(#pulseBoltGrad)"
+    opacity="0.92"
+  />
+</svg>

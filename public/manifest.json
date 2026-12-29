@@ -1,0 +1,19 @@
+{
+  "id": "/",
+  "name": "Gravix-Pulse",
+  "short_name": "Gravix-Pulse",
+  "description": "Real-time multilingual AI meeting, coding and technical assessment copilot.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#0c1018",
+  "theme_color": "#0c1018",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
