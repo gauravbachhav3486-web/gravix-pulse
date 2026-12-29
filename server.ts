@@ -15,7 +15,7 @@ import {
   createStreamingAntiRoboticFilter,
   type PromptProfileInput,
   type QuestionIntentBucket,
-} from './src/utils/promptBuilder';
+} from './src/utils/promptBuilder.ts';
 import {
   CONTENT_SECURITY_POLICY,
   DEFAULT_OLLAMA_MODEL,
@@ -24,7 +24,7 @@ import {
   MissingApiKeyError,
   parseSafeOllamaBaseUrl,
   resolveGeminiApiKey,
-} from './server/middleware/security';
+} from './server/middleware/security.ts';
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
