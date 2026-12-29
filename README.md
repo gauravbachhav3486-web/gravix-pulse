@@ -2,7 +2,7 @@
 
 ### Real-Time Multilingual AI Meeting, Coding & Technical Prep Copilot
 
-[![Live Demo](https://shields.io)](https://onrender.com)
+[![Live Demo](https://shields.io)](https://https://onrender.com)
 [![License: MIT](https://shields.io)](LICENSE)
 [![Docker Ready](https://shields.io)](Dockerfile)
 [![Chrome Extension](https://shields.io)](chrome-extension/)
@@ -100,7 +100,7 @@ Open `http://localhost:3000` in your browser.
 3. Click the **Gravix-Pulse** extension icon to open the copilot cleanly in your browser side panel.
 
 ### 4. Windows Desktop App (`.exe`)
-* Download the latest installer from the [GitHub Releases](https://github.com) page, or build locally using `npm run dist:win`.
+* Download the latest installer from the [GitHub Releases](https://https://github.com/releases) page, or build locally using `npm run dist:win`.
 
 ---
 
@@ -120,6 +120,7 @@ Community contributions are welcome! You can add new domain presets (e.g., *Prod
 ## 👨‍💻 Engineered By
 
 **Gaurav Bachhav** — Full-Stack Python Developer & Data Analytics Builder  
-* **Live App:** [https://onrender.com](https://onrender.com)
+* **Live App:** [https://https://onrender.com](https://https://onrender.com)
 * **GitHub:** [@gauravbachhav3486-web](https://github.com/gauravbachhav3486-web)
+
 
